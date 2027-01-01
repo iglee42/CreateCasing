@@ -751,10 +751,8 @@
   "block.createcasing.zinc_steam_engine": "Цинковый паровой двигатель",
   "block.createcasing.zinc_steam_whistle": "Цинковый паровой свисток",
   "block.createcasing.zinc_valve_handle": "Цинковая ручка вентиля",
-
   "block.createcasing.custom_mixer.tooltip": "МЕХАНИЧЕСКИЙ СМЕШИВАТЕЛЬ",
   "block.createcasing.custom_mixer.tooltip.summary": "_Работает_ как _обычный_ смешиватель.",
-
   "createcasing.auto_clutch.configured_value": "Целевое значение",
   "createcasing.auto_clutch.mode": "Отслеживаемый показатель",
   "createcasing.auto_clutch.mode.used_stress": "Создаваемая нагрузка",
@@ -765,10 +763,8 @@
   "createcasing.auto_clutch.operation.less": "Меньше",
   "createcasing.auto_clutch.operation.equals": "Равна",
   "createcasing.auto_clutch.operation.greater": "Больше",
-
   "block.createcasing.custom_press.tooltip": "МЕХАНИЧЕСКИЙ ПРЕСС",
   "block.createcasing.custom_press.tooltip.summary": "_Работает_ как _обычный_ пресс.",
-
   "item.createcasing.vertical_brass_gearbox": "Латунная вертикальная угловая передача",
   "item.createcasing.vertical_copper_gearbox": "Медная вертикальная угловая передача",
   "item.createcasing.vertical_industrial_iron_gearbox": "Промышленная вертикальная угловая передача",
@@ -781,15 +777,11 @@
   "item.createcasing.processing_chorium": "Обработка хориевого слитка",
   "item.createcasing.andesite_sheet": "Андезитовый лист",
   "item.createcasing.zinc_sheet": "Цинковый лист",
-
   "createcasing.ponder.tag.encased_blocks": "Create: Encased",
   "createcasing.ponder.tag.encased_blocks.description": "Компоненты, добавленные Create: Encased",
-
   "createcasing.ponder.creative_cogwheel.header": "Генерацией силы вращения творческими шестернями",
   "createcasing.ponder.creative_cogwheel.text_1": "Творческие шестерни — это компактные и настраиваемые источники силы вращения",
   "createcasing.ponder.creative_cogwheel.text_2": "Генерируемая скорость может быть настроена на панели параметров",
-
-
   "createcasing.ponder.configurable_gearbox.header": "Нескучной альтернативой угловой передаче",
   "createcasing.ponder.configurable_gearbox.text_1": "Угловые передачи полезны для изменения направления вращения вала",
   "createcasing.ponder.configurable_gearbox.text_2": "Но они не подходят, когда вы хотите направить вращение по нескольким осям",
@@ -797,15 +789,47 @@
   "createcasing.ponder.configurable_gearbox.text_4": "Вы можете добавить в неё дополнительный вал, кликнув ПКМ по свободной стороне с валом в руке",
   "createcasing.ponder.configurable_gearbox.text_5": "Вы можете добавить в неё дополнительный вал, кликнув ПКМ по свободной стороне с гаечным ключом",
   "createcasing.ponder.configurable_gearbox.text_6": "Добавленные валы могут быть убраны гаечным ключом",
-
   "createcasing.ponder.shared.rpm16": "16 об/мин",
   "createcasing.ponder.shared.rpm16_source": "Источник: 16 об/мин",
   "createcasing.ponder.shared.rpm32": "32 об/мин",
   "createcasing.ponder.shared.rpm8": "8 об/мин",
   "createcasing.ponder.shared.storage_on_contraption": "Присоединённые к штуковине инвентари будут подбирать предметы автоматически",
-
   "createcasing.ponder.auto_clutch.header": "Автономным управлением силой вращения с помощью настраиваемого сцепления",
   "createcasing.ponder.auto_clutch.text_1": "Настраиваемое сцепление передаёт вращение по прямой",
   "createcasing.ponder.auto_clutch.text_2": "При соблюдении настроенного условия оно разрывает соединение",
-  "createcasing.ponder.auto_clutch.text_3": "Кликните ПКМ для открытия его интерфейса настройки"
+  "createcasing.ponder.auto_clutch.text_3": "Кликните ПКМ для открытия его интерфейса настройки",
+  "createcasing.keyinfo.material_selector": "Селекционер материалов Caser",
+  "block.createcasing.zinc_clutch": "Цинковое сцепление",
+  "block.createcasing.zinc_slicer": "Цинк Слайсер",
+  "item.createcasing.shadow_steel_sheet": "Лист теневой стали",
+  "block.createcasing.zinc_mechanical_roller": "Цинк механический ролик",
+  "item.createcasing.recaser": "мастер",
+  "block.createcasing.zinc_mechanical_plough": "Цинк механический плуг",
+  "block.createcasing.zinc_automatic_clutch": "Автоматическое сцепление цинка",
+  "item.createcasing.chorium_sheet": "Хориевый лист",
+  "block.createcasing.zinc_chain_conveyor": "Конвейер Zinc Chain",
+  "block.createcasing.zinc_mechanical_saw": "Цинк механическая пила",
+  "block.createcasing.zinc_depot": "Цинковый склад",
+  "item.createcasing.refined_radiance_sheet": "Утонченный радиационный лист",
+  "block.createcasing.zinc_mixer": "Цинк-миксер",
+  "item.createcasing.recaser.tooltip.summary": "Измените стиль своих блоков.",
+  "block.createcasing.zinc_press": "Цинковый пресс",
+  "block.createcasing.zinc_deployer": "Разработчик Zinc",
+  "block.createcasing.zinc_portable_storage_interface": "Портативный интерфейс хранения цинка",
+  "item.createcasing.recaser.tooltip.condition1": "При использовании на блоках",
+  "item.createcasing.weathered_iron_sheet": "Железный лист",
+  "block.createcasing.zinc_configurable_gearbox": "Конфигурируемый Zinc Gearbox",
+  "item.createcasing.vertical_zinc_gearbox": "Вертикальный цинковый Gearbox",
+  "block.createcasing.zinc_adjustable_chain_gearshift": "Zinc регулируемая цепь Gearshift",
+  "block.createcasing.zinc_encased_chain_drive": "Цинк Encased Chain Drive",
+  "block.createcasing.zinc_mechanical_drill": "Цинк механический бур",
+  "block.createcasing.zinc_gearshift": "Цинк Гиршифт",
+  "createcasing.display_source.auto_clutch": "Автоматическое сцепление",
+  "item.createcasing.recaser.tooltip.behaviour1": "Changes корпус/материал блока. Sneak , взаимодействуя на резервуаре, чтобы изменить целый резервуар.",
+  "item.createcasing.industrial_iron_sheet": "Лист промышленного железа",
+  "item.createcasing.recaser.tooltip.condition2": "При нажатии клавиши Selector Material",
+  "item.createcasing.recaser.tooltip.behaviour2": "Opens Интерфейс для change выбранного material .",
+  "block.createcasing.zinc_mechanical_harvester": "Цинк механический сборщик",
+  "block.createcasing.zinc_gearbox": "Цинковая коробка передач",
+  "block.createcasing.zinc_encased_fan": "Zinc Encased Fan скачать"
 }
